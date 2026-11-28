@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T03:59:17.759Z",
-  "lastNewsScan": "2026-11-28T03:59:17.757Z",
+  "generatedAt": "2026-11-28T13:16:42.751Z",
+  "lastNewsScan": "2026-11-28T13:16:42.749Z",
   "fund": "Gallierafonden",
   "baseline": "2018-03-29",
   "denseFrom": "2023-09-07",
@@ -3661,20 +3661,20 @@
     {
       "date": "2019-03-29",
       "type": "utdelning",
-      "ticker": "NDA-SE.ST",
-      "name": "Nordea Bank",
-      "perShare": 7.7431803,
-      "shares": 20000,
-      "amount": 154864
-    },
-    {
-      "date": "2019-03-29",
-      "type": "utdelning",
       "ticker": "SWED-A.ST",
       "name": "Swedbank",
       "perShare": 14.2,
       "shares": 13000,
       "amount": 184600
+    },
+    {
+      "date": "2019-03-29",
+      "type": "utdelning",
+      "ticker": "NDA-SE.ST",
+      "name": "Nordea Bank",
+      "perShare": 7.7431803,
+      "shares": 20000,
+      "amount": 154864
     },
     {
       "date": "2019-03-28",

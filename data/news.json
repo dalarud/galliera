@@ -2263,6 +2263,51 @@
       "lastSeen": "2026-11-28T03:59:17.757Z"
     }
   },
-  "lastScan": "2026-11-28T03:59:17.757Z",
-  "errors": []
+  "lastScan": "2026-11-28T13:16:42.749Z",
+  "errors": [
+    {
+      "query": "Gallierafonden",
+      "error": "Google News 503"
+    },
+    {
+      "query": "Galliera kungen aktier",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungens aktier",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungens portfölj",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungens aktieportfölj",
+      "error": "Google News 429"
+    },
+    {
+      "query": "kungen säljer aktier",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungen köper aktier",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungafamiljen aktier Holdings",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungafamiljens portföljer",
+      "error": "Google News 503"
+    },
+    {
+      "query": "kungliga förvaltaren aktier",
+      "error": "Google News 503"
+    },
+    {
+      "query": "Carl XVI Gustaf aktier",
+      "error": "Google News 503"
+    }
+  ]
 }
