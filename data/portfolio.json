@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T21:03:18.987Z",
-  "lastNewsScan": "2026-11-28T21:03:18.985Z",
+  "generatedAt": "2026-11-29T02:17:45.631Z",
+  "lastNewsScan": "2026-11-29T02:17:45.628Z",
   "fund": "Gallierafonden",
   "baseline": "2018-03-29",
   "denseFrom": "2023-09-07",
@@ -2698,20 +2698,20 @@
     {
       "date": "2025-04-30",
       "type": "utdelning",
-      "ticker": "ATCO-B.ST",
-      "name": "Atlas Copco",
-      "perShare": 1.5,
-      "shares": 16300,
-      "amount": 24450
-    },
-    {
-      "date": "2025-04-30",
-      "type": "utdelning",
       "ticker": "MCOV-B.ST",
       "name": "Medicover",
       "perShare": 1.6833001,
       "shares": 14600,
       "amount": 24576
+    },
+    {
+      "date": "2025-04-30",
+      "type": "utdelning",
+      "ticker": "ATCO-B.ST",
+      "name": "Atlas Copco",
+      "perShare": 1.5,
+      "shares": 16300,
+      "amount": 24450
     },
     {
       "date": "2025-04-30",
