@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T01:46:21.718Z",
-  "lastNewsScan": "2026-12-06T01:46:21.715Z",
+  "generatedAt": "2026-12-06T10:33:29.391Z",
+  "lastNewsScan": "2026-12-06T10:33:29.389Z",
   "fund": "Gallierafonden",
   "baseline": "2018-03-29",
   "denseFrom": "2023-09-07",
@@ -2707,20 +2707,20 @@
     {
       "date": "2025-04-30",
       "type": "utdelning",
-      "ticker": "MCOV-B.ST",
-      "name": "Medicover",
-      "perShare": 1.6842752,
-      "shares": 14600,
-      "amount": 24590
-    },
-    {
-      "date": "2025-04-30",
-      "type": "utdelning",
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco",
       "perShare": 1.5,
       "shares": 16300,
       "amount": 24450
+    },
+    {
+      "date": "2025-04-30",
+      "type": "utdelning",
+      "ticker": "MCOV-B.ST",
+      "name": "Medicover",
+      "perShare": 1.6842752,
+      "shares": 14600,
+      "amount": 24590
     },
     {
       "date": "2025-04-30",
@@ -2968,20 +2968,20 @@
     {
       "date": "2024-03-28",
       "type": "utdelning",
-      "ticker": "VOLV-B.ST",
-      "name": "Volvo",
-      "perShare": 18,
-      "shares": 10327,
-      "amount": 185886
-    },
-    {
-      "date": "2024-03-28",
-      "type": "utdelning",
       "ticker": "SKA-B.ST",
       "name": "Skanska",
       "perShare": 5.5,
       "shares": 13900,
       "amount": 76450
+    },
+    {
+      "date": "2024-03-28",
+      "type": "utdelning",
+      "ticker": "VOLV-B.ST",
+      "name": "Volvo",
+      "perShare": 18,
+      "shares": 10327,
+      "amount": 185886
     },
     {
       "date": "2024-03-22",
