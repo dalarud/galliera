@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T08:08:59.611Z",
-  "lastNewsScan": "2026-12-19T08:08:59.608Z",
+  "generatedAt": "2026-12-19T14:21:07.935Z",
+  "lastNewsScan": "2026-12-19T14:21:07.928Z",
   "fund": "Gallierafonden",
   "baseline": "2018-03-29",
   "denseFrom": "2023-09-07",
@@ -2707,20 +2707,20 @@
     {
       "date": "2025-04-30",
       "type": "utdelning",
-      "ticker": "MCOV-B.ST",
-      "name": "Medicover",
-      "perShare": 1.6862221,
-      "shares": 14600,
-      "amount": 24619
-    },
-    {
-      "date": "2025-04-30",
-      "type": "utdelning",
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco",
       "perShare": 1.5,
       "shares": 16300,
       "amount": 24450
+    },
+    {
+      "date": "2025-04-30",
+      "type": "utdelning",
+      "ticker": "MCOV-B.ST",
+      "name": "Medicover",
+      "perShare": 1.6862221,
+      "shares": 14600,
+      "amount": 24619
     },
     {
       "date": "2025-04-30",
@@ -3607,20 +3607,20 @@
     {
       "date": "2019-05-08",
       "type": "utdelning",
-      "ticker": "KINV-B.ST",
-      "name": "Kinnevik",
-      "perShare": 4.25,
-      "shares": 12000,
-      "amount": 51000
-    },
-    {
-      "date": "2019-05-08",
-      "type": "utdelning",
       "ticker": "ARJO-B.ST",
       "name": "Arjo",
       "perShare": 0.55,
       "shares": 180000,
       "amount": 99000
+    },
+    {
+      "date": "2019-05-08",
+      "type": "utdelning",
+      "ticker": "KINV-B.ST",
+      "name": "Kinnevik",
+      "perShare": 4.25,
+      "shares": 12000,
+      "amount": 51000
     },
     {
       "date": "2019-04-30",
@@ -3670,20 +3670,20 @@
     {
       "date": "2019-03-29",
       "type": "utdelning",
-      "ticker": "NDA-SE.ST",
-      "name": "Nordea Bank",
-      "perShare": 7.756621,
-      "shares": 20000,
-      "amount": 155132
-    },
-    {
-      "date": "2019-03-29",
-      "type": "utdelning",
       "ticker": "SWED-A.ST",
       "name": "Swedbank",
       "perShare": 14.2,
       "shares": 13000,
       "amount": 184600
+    },
+    {
+      "date": "2019-03-29",
+      "type": "utdelning",
+      "ticker": "NDA-SE.ST",
+      "name": "Nordea Bank",
+      "perShare": 7.756621,
+      "shares": 20000,
+      "amount": 155132
     },
     {
       "date": "2019-03-28",
