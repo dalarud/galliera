@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T01:18:51.915Z",
-  "lastNewsScan": "2027-01-02T01:18:51.912Z",
+  "generatedAt": "2027-01-02T07:52:01.895Z",
+  "lastNewsScan": "2027-01-02T07:52:01.807Z",
   "fund": "Gallierafonden",
   "baseline": "2018-03-29",
   "denseFrom": "2023-09-07",
@@ -2486,20 +2486,20 @@
     {
       "date": "2026-04-30",
       "type": "utdelning",
-      "ticker": "MCOV-B.ST",
-      "name": "Medicover",
-      "perShare": 2.2448,
-      "shares": 14600,
-      "amount": 32774
-    },
-    {
-      "date": "2026-04-30",
-      "type": "utdelning",
       "ticker": "SECU-B.ST",
       "name": "Securitas",
       "perShare": 2.65,
       "shares": 30800,
       "amount": 81620
+    },
+    {
+      "date": "2026-04-30",
+      "type": "utdelning",
+      "ticker": "MCOV-B.ST",
+      "name": "Medicover",
+      "perShare": 2.2448,
+      "shares": 14600,
+      "amount": 32774
     },
     {
       "date": "2026-04-29",
@@ -2707,20 +2707,20 @@
     {
       "date": "2025-04-30",
       "type": "utdelning",
-      "ticker": "MCOV-B.ST",
-      "name": "Medicover",
-      "perShare": 1.6836001,
-      "shares": 14600,
-      "amount": 24581
-    },
-    {
-      "date": "2025-04-30",
-      "type": "utdelning",
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco",
       "perShare": 1.5,
       "shares": 16300,
       "amount": 24450
+    },
+    {
+      "date": "2025-04-30",
+      "type": "utdelning",
+      "ticker": "MCOV-B.ST",
+      "name": "Medicover",
+      "perShare": 1.6836001,
+      "shares": 14600,
+      "amount": 24581
     },
     {
       "date": "2025-04-30",
@@ -3067,20 +3067,20 @@
     {
       "date": "2023-04-28",
       "type": "utdelning",
-      "ticker": "ATCO-A.ST",
-      "name": "Atlas Copco A",
-      "perShare": 1.15,
-      "shares": 28000,
-      "amount": 32200
-    },
-    {
-      "date": "2023-04-28",
-      "type": "utdelning",
       "ticker": "SAND.ST",
       "name": "Sandvik",
       "perShare": 5,
       "shares": 12000,
       "amount": 60000
+    },
+    {
+      "date": "2023-04-28",
+      "type": "utdelning",
+      "ticker": "ATCO-A.ST",
+      "name": "Atlas Copco A",
+      "perShare": 1.15,
+      "shares": 28000,
+      "amount": 32200
     },
     {
       "date": "2023-04-27",
@@ -3373,20 +3373,20 @@
     {
       "date": "2021-04-28",
       "type": "utdelning",
-      "ticker": "ATCO-A.ST",
-      "name": "Atlas Copco A",
-      "perShare": 0.9125,
-      "shares": 28000,
-      "amount": 25550
-    },
-    {
-      "date": "2021-04-28",
-      "type": "utdelning",
       "ticker": "SAND.ST",
       "name": "Sandvik",
       "perShare": 6.5,
       "shares": 12000,
       "amount": 78000
+    },
+    {
+      "date": "2021-04-28",
+      "type": "utdelning",
+      "ticker": "ATCO-A.ST",
+      "name": "Atlas Copco A",
+      "perShare": 0.9125,
+      "shares": 28000,
+      "amount": 25550
     },
     {
       "date": "2021-04-28",
@@ -3607,20 +3607,20 @@
     {
       "date": "2019-05-08",
       "type": "utdelning",
-      "ticker": "KINV-B.ST",
-      "name": "Kinnevik",
-      "perShare": 4.25,
-      "shares": 12000,
-      "amount": 51000
-    },
-    {
-      "date": "2019-05-08",
-      "type": "utdelning",
       "ticker": "ARJO-B.ST",
       "name": "Arjo",
       "perShare": 0.55,
       "shares": 180000,
       "amount": 99000
+    },
+    {
+      "date": "2019-05-08",
+      "type": "utdelning",
+      "ticker": "KINV-B.ST",
+      "name": "Kinnevik",
+      "perShare": 4.25,
+      "shares": 12000,
+      "amount": 51000
     },
     {
       "date": "2019-04-30",
